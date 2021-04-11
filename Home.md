@@ -7,9 +7,9 @@ Install as last item through JSGME.
 
 Getting started.
 1. After activation through JSGME, open game folder: ...\Steel Fury - Kharkov 1942
-2. Find file 0_tankid_change.bat and double click it (or drop .engscr file from mission script folder on it for other missions)
-3. Select country, tank category and model choices three by item number when prompted
-4. After confirmation of the changes, restart mission
+1. Find file 0_tankid_change.bat and double click it (or drop .engscr file from mission script folder on it for other missions)
+1. Select country, tank category and model choices by item number when prompted
+1. After confirmation of the changes, restart mission
 
 v.01c
 12.03.2017
